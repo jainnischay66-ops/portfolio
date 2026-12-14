@@ -7,10 +7,11 @@
   <meta name="description" content="Official portfolio of Nischay Jain — B.Tech CS Student at Newton School of Technology, Competitive Programmer on Codeforces (insaneNischay), and Cybersecurity & CTF enthusiast.">
   <meta name="keywords" content="Nischay Jain, Competitive Programming, Cybersecurity, CTF, Codeforces, Newton School of Technology, Portfolio">
   <meta name="author" content="Nischay Jain">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%23070b14'/><text x='16' y='21' font-family='monospace' font-size='14' font-weight='bold' fill='%2300f0ff' text-anchor='middle'>NJ</text></svg>">
 
   <!-- Open Graph / Meta -->
   <meta property="og:title" content="Nischay Jain — Cybersecurity & Competitive Programming">
-  <meta property="og:description" content="Portfolio of Nischay Jain: Algorithms, CTF problem solving, and software engineering.">
+  <meta property="og:description" content="Portfolio of Nischay Jain: Competitive Programming on Codeforces, CTF problem solving, and software engineering.">
   <meta property="og:type" content="website">
 
   <!-- Google Fonts -->
@@ -69,6 +70,17 @@
   --trans-fast: 0.18s ease;
   --trans-norm: 0.28s cubic-bezier(0.16, 1, 0.3, 1);
   --trans-slow: 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+
+  /* Spacing Scale */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-24: 96px;
 }
 
 /* --------------------------------------------------
@@ -85,6 +97,7 @@ html {
   scroll-padding-top: 5rem;
   font-size: 16px;
   background-color: var(--bg-dark);
+  overflow-x: clip;
 }
 
 body {
@@ -94,7 +107,7 @@ body {
   line-height: 1.65;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
-  overflow-x: hidden;
+  overflow-x: clip;
   position: relative;
   min-height: 100vh;
 }
@@ -184,9 +197,9 @@ input:focus-visible {
    -------------------------------------------------- */
 .container {
   width: 100%;
-  max-width: 1200px;
+  max-width: 1280px;
   margin: 0 auto;
-  padding: 0 1.5rem;
+  padding: 0 var(--space-6);
   position: relative;
   z-index: 1;
 }
@@ -200,7 +213,7 @@ input:focus-visible {
 }
 
 .section {
-  padding: 6.5rem 0;
+  padding: var(--space-24) 0;
   position: relative;
   z-index: 1;
 }
@@ -235,7 +248,7 @@ input:focus-visible {
   font-size: 1.125rem;
   color: var(--text-muted);
   max-width: 650px;
-  margin-bottom: 3.5rem;
+  margin-bottom: var(--space-12);
   line-height: 1.6;
 }
 
@@ -246,7 +259,7 @@ input:focus-visible {
   -webkit-backdrop-filter: blur(16px);
   border: 1px solid var(--border-glass);
   border-radius: 1.25rem;
-  padding: 2rem;
+  padding: var(--space-8);
   transition: transform var(--trans-norm), border-color var(--trans-norm), box-shadow var(--trans-norm);
   box-shadow: var(--shadow-md);
   position: relative;
@@ -353,10 +366,11 @@ input:focus-visible {
   display: flex;
   align-items: center;
   justify-content: space-between;
+  gap: var(--space-6);
   width: 100%;
-  max-width: 1200px;
+  max-width: 1280px;
   margin: 0 auto;
-  padding: 0 1.5rem;
+  padding: 0 var(--space-6);
 }
 
 .nav-brand {
@@ -394,18 +408,21 @@ input:focus-visible {
 .nav-links {
   display: flex;
   align-items: center;
-  gap: 1.75rem;
+  gap: var(--space-6);
+  flex-wrap: nowrap;
 }
 
 .nav-link {
-  font-size: 0.925rem;
+  font-size: 0.9rem;
   font-weight: 500;
   color: var(--text-muted);
   display: flex;
   align-items: center;
-  gap: 0.4rem;
+  gap: var(--space-2);
   position: relative;
-  padding: 0.4rem 0;
+  padding: var(--space-2) 0;
+  white-space: nowrap;
+  flex-shrink: 0;
 }
 
 .nav-link i {
@@ -435,7 +452,16 @@ input:focus-visible {
 .nav-actions {
   display: flex;
   align-items: center;
-  gap: 1rem;
+  gap: var(--space-3);
+  flex-shrink: 0;
+}
+
+.nav-actions .btn-sm {
+  height: 36px;
+  padding: 0 var(--space-4);
+  white-space: nowrap;
+  font-size: 0.825rem;
+  line-height: 1;
 }
 
 .menu-toggle {
@@ -453,18 +479,18 @@ input:focus-visible {
    7. Hero Section
    -------------------------------------------------- */
 .hero {
-  padding: 9rem 0 5rem;
-  min-height: 90vh;
+  padding: calc(4.5rem + var(--space-12)) 0 var(--space-16);
+  min-height: 85vh;
   display: flex;
-  align-items: center;
+  align-items: flex-start;
   position: relative;
 }
 
 .hero-container {
   display: grid;
   grid-template-columns: 1.15fr 0.85fr;
-  gap: 3.5rem;
-  align-items: center;
+  gap: var(--space-12);
+  align-items: start;
 }
 
 .status-pill {
@@ -498,11 +524,11 @@ input:focus-visible {
 }
 
 .hero-title {
-  font-size: clamp(2.75rem, 5.5vw, 4.25rem);
+  font-size: clamp(2.15rem, 4.4vw, 3.75rem);
   font-weight: 800;
-  letter-spacing: -0.04em;
-  line-height: 1.08;
-  margin-bottom: 1.5rem;
+  letter-spacing: -0.03em;
+  line-height: 1.2;
+  margin-bottom: var(--space-6);
 }
 
 .hero-description {
@@ -1893,14 +1919,50 @@ input:focus-visible {
 /* --------------------------------------------------
    16. Responsive Media Queries
    -------------------------------------------------- */
+@media (max-width: 1280px) {
+  .nav-links {
+    position: fixed;
+    top: 4.5rem;
+    left: 0;
+    width: 100%;
+    background: rgba(7, 11, 20, 0.97);
+    backdrop-filter: blur(25px);
+    -webkit-backdrop-filter: blur(25px);
+    border-bottom: 1px solid var(--border-glass);
+    flex-direction: column;
+    padding: var(--space-6);
+    gap: var(--space-4);
+    transform: translateY(-120%);
+    opacity: 0;
+    pointer-events: none;
+    transition: all var(--trans-norm);
+    z-index: 999;
+  }
+
+  .nav-links.active {
+    transform: translateY(0);
+    opacity: 1;
+    pointer-events: auto;
+  }
+
+  .menu-toggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    height: 36px;
+    padding: 0 var(--space-3);
+  }
+}
+
 @media (max-width: 1024px) {
   .hero-container {
     grid-template-columns: 1fr;
-    gap: 3rem;
+    gap: var(--space-12);
   }
 
   .hero-visual {
     max-width: 600px;
+    width: 100%;
   }
 
   .stats-grid {
@@ -1917,37 +1979,28 @@ input:focus-visible {
 }
 
 @media (max-width: 768px) {
-  .nav-links {
-    position: fixed;
-    top: 4.5rem;
-    left: 0;
-    width: 100%;
-    background: rgba(7, 11, 20, 0.97);
-    backdrop-filter: blur(25px);
-    border-bottom: 1px solid var(--border-glass);
-    flex-direction: column;
-    padding: 1.5rem;
-    gap: 1.25rem;
-    transform: translateY(-120%);
-    opacity: 0;
-    pointer-events: none;
-    transition: all var(--trans-norm);
+  .section {
+    padding: var(--space-16) 0;
   }
 
-  .nav-links.active {
-    transform: translateY(0);
-    opacity: 1;
-    pointer-events: auto;
+  .glass-card {
+    padding: var(--space-6);
   }
 
-  .menu-toggle {
-    display: block;
+  .container {
+    padding: 0 var(--space-4);
+  }
+
+  .nav-container {
+    padding: 0 var(--space-4);
+    gap: var(--space-3);
   }
 
   .skills-grid,
   .security-grid,
   .cp-topics-grid,
-  .contact-cards-grid {
+  .contact-cards-grid,
+  .dsa-grid {
     grid-template-columns: 1fr;
   }
 
@@ -1967,15 +2020,48 @@ input:focus-visible {
   .cp-numbers {
     width: 100%;
     justify-content: space-between;
+    gap: var(--space-4);
+    flex-wrap: wrap;
   }
 
   .contact-wrapper {
-    padding: 1.75rem;
+    padding: var(--space-6);
   }
 
   .email-cta-box {
     flex-direction: column;
     align-items: flex-start;
+  }
+}
+
+@media (max-width: 640px) {
+  .nav-replay-intro-btn span,
+  .nav-intro-btn span {
+    display: none;
+  }
+
+  .nav-replay-intro-btn,
+  .nav-intro-btn {
+    padding: 0 var(--space-3);
+  }
+
+  .nav-actions .btn-sm {
+    padding: 0 var(--space-3);
+    font-size: 0.78rem;
+  }
+
+  .brand-name {
+    font-size: 1rem;
+  }
+
+  .cp-dashboard {
+    padding: var(--space-4);
+    gap: var(--space-6);
+  }
+
+  .cp-matrix-container,
+  .dsa-progress-card {
+    padding: var(--space-4);
   }
 }
 
@@ -2157,14 +2243,18 @@ input:focus-visible {
 .nav-intro-btn {
   display: inline-flex;
   align-items: center;
-  gap: 0.4rem;
+  justify-content: center;
+  gap: var(--space-2);
   background: rgba(0, 240, 255, 0.08);
   border: 1px solid rgba(0, 240, 255, 0.28);
   color: var(--accent-cyan);
-  padding: 0.4rem 0.85rem;
+  height: 36px;
+  padding: 0 var(--space-3);
   border-radius: 9999px;
   font-size: 0.825rem;
   font-weight: 600;
+  white-space: nowrap;
+  line-height: 1;
   cursor: pointer;
   transition: all var(--trans-fast);
 }
@@ -3161,14 +3251,18 @@ body.intro-active #portfolioRoot {
   border: 1px solid rgba(0, 240, 255, 0.4);
   color: var(--accent-cyan);
   font-family: var(--font-mono);
-  font-size: 0.78rem;
+  font-size: 0.825rem;
   font-weight: 700;
-  padding: 0.4rem 0.85rem;
+  height: 36px;
+  padding: 0 var(--space-3);
   border-radius: 9999px;
   cursor: pointer;
   display: inline-flex;
   align-items: center;
-  gap: 0.45rem;
+  justify-content: center;
+  gap: var(--space-2);
+  white-space: nowrap;
+  line-height: 1;
   transition: all var(--trans-fast);
   box-shadow: 0 0 12px rgba(0, 240, 255, 0.2);
 }
@@ -3196,6 +3290,102 @@ body.intro-active #portfolioRoot {
 
 .hero-tour-sublink:hover {
   color: var(--accent-cyan);
+}
+
+/* DSA Progress Block & Learning Group */
+.dsa-progress-card {
+  background: rgba(7, 11, 20, 0.65);
+  border: 1px solid var(--border-glass);
+  border-radius: 1rem;
+  padding: var(--space-6);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.dsa-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-6);
+}
+
+.dsa-subblock {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.dsa-label {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--accent-cyan);
+}
+
+.dsa-band-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.dsa-band-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-1) var(--space-3);
+  border-radius: 0.5rem;
+  background: rgba(0, 240, 255, 0.06);
+  border: 1px solid rgba(0, 240, 255, 0.2);
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  color: var(--text-main);
+}
+
+.dsa-band-pill strong {
+  color: var(--accent-teal);
+}
+
+.dsa-momentum-text {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  line-height: 1.55;
+}
+
+.dsa-momentum-text strong {
+  color: var(--text-main);
+}
+
+.skills-learning-group {
+  margin-top: var(--space-4);
+  padding-top: var(--space-4);
+  border-top: 1px solid var(--border-glass);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.skills-learning-label {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--text-dim);
+}
+
+.hackathons-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: var(--space-6);
+}
+
+.cp-freshness {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  color: var(--text-dim);
+  margin-top: calc(var(--space-12) * -1 + var(--space-3));
+  margin-bottom: var(--space-8);
 }
 
 </style>
@@ -3297,7 +3487,7 @@ body.intro-active #portfolioRoot {
       <!-- Act 4: Weaponized Capabilities Arsenal (8.5s - 10.3s) -->
       <div class="yt-scene yt-scene-4" id="ytScene4">
         <div class="yt-kinetic-cards">
-          <div class="yt-kinetic-item" id="kCard1"><i class="fa-solid fa-bolt"></i> 150+ Codeforces Algorithmic Battles (@insaneNischay)</div>
+          <div class="yt-kinetic-item" id="kCard1"><i class="fa-solid fa-bolt"></i> <span data-stat="totalSolvedDisplay">345+</span> Codeforces Algorithmic Battles (@insaneNischay)</div>
           <div class="yt-kinetic-item" id="kCard2"><i class="fa-solid fa-shield-halved"></i> picoCTF Competitor &bull; Reverse Engineering &amp; Binary Pwn</div>
           <div class="yt-kinetic-item" id="kCard3"><i class="fa-solid fa-graduation-cap"></i> Newton School of Technology &bull; Secure Systems Architect</div>
         </div>
@@ -3361,7 +3551,7 @@ body.intro-active #portfolioRoot {
           <p class="slide-desc">
             I'm <strong>Nischay Jain</strong>, a first-year Computer Science undergraduate at 
             <strong>Newton School of Technology (Rishihood University)</strong>. 
-            I bridge the gap between rigorous algorithmic problem-solving and offensive/defensive security architecture.
+            I bridge the gap between rigorous algorithmic problem-solving and offensive/defensive security architecture, and I'm actively building my DSA foundation through consistent Codeforces practice.
           </p>
 
           <div class="slide-cards-grid">
@@ -3386,17 +3576,17 @@ body.intro-active #portfolioRoot {
         <!-- Part 2: Competitive Programming & Algorithms -->
         <div class="showcase-slide" data-index="1">
           <div class="slide-chapter-badge"><i class="fa-solid fa-chart-line"></i> CHAPTER 02 // ALGORITHMIC RIGOR</div>
-          <h2 class="slide-title">150+ Conquered Algorithmic Challenges</h2>
-          <p class="slide-desc">
-            Solving problems daily on Codeforces as <strong>@insaneNischay</strong> (Current: 483 Newbie &bull; actively preparing for ICPC & climbing toward Specialist/CM).
+          <h2 class="slide-title"><span data-stat="totalSolvedDisplay">345+</span> Conquered Algorithmic Challenges</h2>
+          <p class="slide-desc" data-stat="tourChapter2Desc">
+            Solving problems daily on Codeforces as <strong>@insaneNischay</strong> (Current: 1157 Newbie &bull; building toward ICPC &bull; Goal: Pupil).
           </p>
 
-          <div class="slide-tags-wall">
-            <div class="slide-tag-item"><i class="fa-solid fa-circle-check"></i> Dynamic Programming (30+ solved)</div>
-            <div class="slide-tag-item"><i class="fa-solid fa-circle-check"></i> Prefix Sums & Two Pointers (40+ solved)</div>
-            <div class="slide-tag-item"><i class="fa-solid fa-circle-check"></i> Bitwise Manipulations & Math (35+ solved)</div>
-            <div class="slide-tag-item"><i class="fa-solid fa-circle-check"></i> Greedy Strategies (45+ solved)</div>
-            <div class="slide-tag-item"><i class="fa-solid fa-circle-check"></i> Binary Search & Sliding Window</div>
+          <div class="slide-tags-wall" data-stat="tourTopicPills">
+            <div class="slide-tag-item"><i class="fa-solid fa-circle-check"></i> Bitwise &amp; Number Theory (155+ solved)</div>
+            <div class="slide-tag-item"><i class="fa-solid fa-circle-check"></i> Prefix Sums &amp; Two Pointers (4 solved)</div>
+            <div class="slide-tag-item"><i class="fa-solid fa-circle-check"></i> Greedy &amp; Constructive (115+ solved)</div>
+            <div class="slide-tag-item"><i class="fa-solid fa-circle-check"></i> Dynamic Programming (10+ solved)</div>
+            <div class="slide-tag-item"><i class="fa-solid fa-circle-check"></i> Binary Search &amp; Sliding Window (6 solved)</div>
           </div>
         </div>
 
@@ -3433,19 +3623,19 @@ body.intro-active #portfolioRoot {
           <div class="slide-chapter-badge"><i class="fa-solid fa-diagram-project"></i> CHAPTER 04 // FEATURED ENGINEERING</div>
           <h2 class="slide-title">Building Solutions with Real-World Value</h2>
           <p class="slide-desc">
-            Bridging conceptual skills with practical applications through national hackathons and open-source development.
+            Bridging conceptual skills with practical applications through <span data-stat="hackathonsText">1 national hackathon</span> and open-source development.
           </p>
 
           <div class="slide-cards-grid">
             <div class="slide-feature-card" style="grid-column: span 2;">
               <div class="slide-f-icon icon-teal"><i class="fa-solid fa-star"></i></div>
-              <h4>Smart India Hackathon '24 &mdash; Dementia Care Solution</h4>
+              <h4>Smart India Hackathon '26 &mdash; Dementia Care Solution</h4>
               <p>Support platform for dementia patients featuring safety geo-fencing, proactive telemetry alerts, and memory cues.</p>
             </div>
             <div class="slide-feature-card">
               <div class="slide-f-icon icon-cyan"><i class="fa-solid fa-folder-tree"></i></div>
-              <h4>CP & CTF Vault</h4>
-              <p>Documented repository of 150+ modular solutions and competition write-ups.</p>
+              <h4>Codeforces Solutions Vault</h4>
+              <p>Automated repository of <span data-stat="totalSolvedDisplay">345+</span> Codeforces Python solutions pushed via CFPusher.</p>
             </div>
           </div>
         </div>
@@ -3493,6 +3683,7 @@ body.intro-active #portfolioRoot {
         <a href="#cp" class="nav-link"><i class="fa-solid fa-terminal"></i> Algorithms</a>
         <a href="#security" class="nav-link"><i class="fa-solid fa-shield-halved"></i> Security</a>
         <a href="#projects" class="nav-link"><i class="fa-solid fa-folder-open"></i> Projects</a>
+        <a href="#hackathons" class="nav-link"><i class="fa-solid fa-trophy"></i> Hackathons</a>
         <a href="#contact" class="nav-link"><i class="fa-regular fa-envelope"></i> Contact</a>
       </nav>
 
@@ -3635,7 +3826,7 @@ body.intro-active #portfolioRoot {
   "focus": ["Cybersecurity", "Competitive Programming"],
   "primary_languages": ["C++20", "Python3"],
   "platform": "Codeforces (@insaneNischay)",
-  "problems_solved": 150+,
+  "problems_solved": "<span data-stat="totalSolvedDisplay">345+</span>",
   "ctf_specialties": ["Reverse Eng", "Crypto", "Web"],
   "mindset": "Break it down, optimize, secure."
 }</div>
@@ -3654,7 +3845,7 @@ body.intro-active #portfolioRoot {
           <div class="stat-card">
             <div class="stat-icon"><i class="fa-solid fa-fire"></i></div>
             <div class="stat-meta">
-              <div class="stat-number">150+</div>
+              <div class="stat-number" data-stat="totalSolvedDisplay">345+</div>
               <div class="stat-label">Algorithmic Problems Solved</div>
             </div>
           </div>
@@ -3678,8 +3869,8 @@ body.intro-active #portfolioRoot {
           <div class="stat-card">
             <div class="stat-icon"><i class="fa-solid fa-lightbulb"></i></div>
             <div class="stat-meta">
-              <div class="stat-number">SIH '24</div>
-              <div class="stat-label">Smart India Hackathon Innovator</div>
+              <div class="stat-number" data-stat="hackathonsChipTitle">1 Hackathon</div>
+              <div class="stat-label">Smart India Hackathon '26 Innovator</div>
             </div>
           </div>
         </div>
@@ -3702,7 +3893,8 @@ body.intro-active #portfolioRoot {
             </p>
             <p>
               Whether it's dissecting an intricate dynamic programming problem, analyzing bitwise constraints for optimal performance, 
-              or investigating memory vulnerabilities in a CTF binary, I thrive on breaking complex puzzles down into modular, solvable pieces.
+              or investigating memory vulnerabilities in a CTF binary, I thrive on breaking complex puzzles down into modular, solvable pieces. 
+              I'm actively building my DSA foundation through consistent Codeforces practice.
             </p>
             <p>
               Beyond coding, I'm an active <strong>chess player</strong>, which keeps my tactical thinking sharp, and I love discussing emerging cyber threats and tech innovations.
@@ -3740,7 +3932,7 @@ body.intro-active #portfolioRoot {
               <p class="edu-degree">B.Tech in Computer Science</p>
               <p class="edu-school">Newton School of Technology at Rishihood University</p>
               <div class="edu-timeline">
-                <span class="timeline-badge"><i class="fa-regular fa-calendar"></i> 2024 – Present</span>
+                <span class="timeline-badge"><i class="fa-regular fa-calendar"></i> 2026 – Present</span>
                 <span class="timeline-badge"><i class="fa-solid fa-location-dot"></i> Sonipat, India</span>
               </div>
             </div>
@@ -3812,16 +4004,23 @@ body.intro-active #portfolioRoot {
               </div>
             </div>
             <div class="tag-cloud">
-              <span class="tech-tag">Prefix Sums</span>
               <span class="tech-tag">Bitwise Manipulations</span>
               <span class="tech-tag">Greedy Algorithms</span>
               <span class="tech-tag">Dynamic Programming</span>
-              <span class="tech-tag">Number Theory & Math</span>
+              <span class="tech-tag">Number Theory &amp; Math</span>
               <span class="tech-tag">String Processing</span>
               <span class="tech-tag">Binary Search</span>
-              <span class="tech-tag">Two Pointers & Sliding Window</span>
+              <span class="tech-tag">Two Pointers</span>
               <span class="tech-tag">Graph Traversal Basics</span>
               <span class="tech-tag">Combinatorics</span>
+            </div>
+            <div class="skills-learning-group">
+              <span class="skills-learning-label">Learning</span>
+              <div class="tag-cloud">
+                <span class="tech-tag">Prefix Sums</span>
+                <span class="tech-tag">Sliding Window</span>
+                <span class="tech-tag">Trees</span>
+              </div>
             </div>
           </div>
 
@@ -3878,6 +4077,7 @@ body.intro-active #portfolioRoot {
         <p class="section-subtitle">
           Building speed, mathematical precision, and asymptotic optimization through daily practice.
         </p>
+        <p class="cp-freshness" data-stat="cfFreshness">Synced from Codeforces &bull; updated just now</p>
 
         <div class="cp-dashboard glass-card">
           <div class="cp-overview">
@@ -3887,18 +4087,18 @@ body.intro-active #portfolioRoot {
               </div>
               <div class="cp-info">
                 <h3>Codeforces: <a href="https://codeforces.com/profile/insaneNischay" target="_blank" rel="noopener" class="cf-link">insaneNischay <i class="fa-solid fa-arrow-up-right-from-square"></i></a></h3>
-                <p>Status: <span class="rank-badge newbie">Newbie</span> &bull; Current Rating: <strong>483</strong> &bull; Goal: <strong>Specialist &rarr; Candidate Master</strong></p>
+                <p data-stat="cpStatusLine">Status: <span class="rank-badge newbie">Newbie</span> &bull; Current Rating: <strong>1157</strong> (Max: 1227, Pupil) &bull; <strong>Goal: Pupil</strong></p>
               </div>
             </div>
 
             <div class="cp-numbers">
               <div class="cp-num-box">
-                <span class="num" id="cfCount">153+</span>
+                <span class="num" id="cfCount" data-stat="totalSolvedDisplay">345+</span>
                 <span class="label">Problems Solved</span>
               </div>
               <div class="cp-num-box">
-                <span class="num">C++ / Py</span>
-                <span class="label">Primary Stack</span>
+                <span class="num" id="cfContests" data-stat="contests">11</span>
+                <span class="label">Contests</span>
               </div>
               <div class="cp-num-box">
                 <span class="num">ICPC</span>
@@ -3910,52 +4110,99 @@ body.intro-active #portfolioRoot {
           <!-- Problem Solving Heatmap / Matrix visualization -->
           <div class="cp-matrix-container">
             <div class="matrix-head">
-              <span class="matrix-title"><i class="fa-solid fa-cubes"></i> Codeforces Problem Grid (150+ Solved)</span>
+              <span class="matrix-title"><i class="fa-solid fa-cubes"></i> Codeforces Problem Grid (<span data-stat="totalSolvedDisplay">345+</span> Solved)</span>
               <span class="matrix-legend">
                 <span class="legend-box l-solved"></span> Solved
                 <span class="legend-box l-target"></span> Next in pipeline
               </span>
             </div>
 
-            <div id="codeforcesGrid" class="codeforces-grid" role="img" aria-label="153 solved problem tiles showing competitive programming progression"></div>
+            <div id="codeforcesGrid" class="codeforces-grid" role="img" aria-label="345 solved problem tiles showing competitive programming progression"></div>
             
             <div class="matrix-footer">
-              <p>Each tile represents an algorithmic hurdle conquered on Codeforces across greedy strategies, prefix sums, binary masks, and dynamic state transitions.</p>
+              <p>Each tile represents an algorithmic hurdle conquered on Codeforces across greedy strategies, two pointers, binary masks, and dynamic state transitions.</p>
             </div>
           </div>
 
           <!-- Topic breakdown cards -->
-          <div class="cp-topics-grid">
+          <div class="cp-topics-grid" id="cpTopicsGrid">
             <div class="topic-item">
               <div class="topic-header">
-                <span>Bitwise & Number Theory</span>
-                <span class="topic-count">35+ solved</span>
-              </div>
-              <div class="progress-bar"><div class="fill" style="width: 85%;"></div></div>
-            </div>
-
-            <div class="topic-item">
-              <div class="topic-header">
-                <span>Prefix Sums & Two Pointers</span>
-                <span class="topic-count">40+ solved</span>
-              </div>
-              <div class="progress-bar"><div class="fill" style="width: 90%;"></div></div>
-            </div>
-
-            <div class="topic-item">
-              <div class="topic-header">
-                <span>Greedy & Constructive</span>
-                <span class="topic-count">45+ solved</span>
+                <span>Bitwise &amp; Number Theory</span>
+                <span class="topic-count">155+ solved</span>
               </div>
               <div class="progress-bar"><div class="fill" style="width: 92%;"></div></div>
             </div>
 
             <div class="topic-item">
               <div class="topic-header">
-                <span>Dynamic Programming & Recursion</span>
-                <span class="topic-count">30+ solved</span>
+                <span>Prefix Sums &amp; Two Pointers</span>
+                <span class="topic-count">4 solved</span>
               </div>
-              <div class="progress-bar"><div class="fill" style="width: 70%;"></div></div>
+              <div class="progress-bar"><div class="fill" style="width: 12%;"></div></div>
+            </div>
+
+            <div class="topic-item">
+              <div class="topic-header">
+                <span>Greedy &amp; Constructive</span>
+                <span class="topic-count">115+ solved</span>
+              </div>
+              <div class="progress-bar"><div class="fill" style="width: 82%;"></div></div>
+            </div>
+
+            <div class="topic-item">
+              <div class="topic-header">
+                <span>Dynamic Programming</span>
+                <span class="topic-count">10+ solved</span>
+              </div>
+              <div class="progress-bar"><div class="fill" style="width: 24%;"></div></div>
+            </div>
+
+            <div class="topic-item">
+              <div class="topic-header">
+                <span>Binary Search &amp; Sliding Window</span>
+                <span class="topic-count">6 solved</span>
+              </div>
+              <div class="progress-bar"><div class="fill" style="width: 16%;"></div></div>
+            </div>
+          </div>
+
+          <!-- Data-Driven DSA Progress Block -->
+          <div class="dsa-progress-card" id="dsaProgressCard">
+            <div class="matrix-head">
+              <span class="matrix-title"><i class="fa-solid fa-chart-simple"></i> DSA Progress &amp; Momentum</span>
+            </div>
+            <div class="dsa-grid">
+              <div class="dsa-subblock">
+                <span class="dsa-label">Current focus (last 60 days)</span>
+                <div class="tag-cloud" data-stat="dsaFocusTags">
+                  <span class="tech-tag">implementation</span>
+                  <span class="tech-tag">math</span>
+                  <span class="tech-tag">greedy</span>
+                </div>
+              </div>
+              <div class="dsa-subblock">
+                <span class="dsa-label">Solved by difficulty</span>
+                <div class="dsa-band-list" data-stat="dsaRatingBands">
+                  <span class="dsa-band-pill">&le;800: <strong>120+</strong></span>
+                  <span class="dsa-band-pill">900&ndash;1100: <strong>165+</strong></span>
+                  <span class="dsa-band-pill">1200&ndash;1400: <strong>25+</strong></span>
+                  <span class="dsa-band-pill">1500+: <strong>10+</strong></span>
+                </div>
+              </div>
+              <div class="dsa-subblock">
+                <span class="dsa-label">Recent momentum</span>
+                <p class="dsa-momentum-text" data-stat="dsaMomentum">
+                  <strong>115+</strong> solved in the last 30 days &bull; <strong>340+</strong> in the last 90<br>
+                  Hardest solved: <strong>Equation (2000)</strong>
+                </p>
+              </div>
+              <div class="dsa-subblock">
+                <span class="dsa-label">Learning path</span>
+                <p class="dsa-momentum-text" data-stat="dsaLearningPath">
+                  Strengthening <strong>implementation, math, greedy</strong> &mdash; next up: <strong>trees, graphs</strong>
+                </p>
+              </div>
             </div>
           </div>
         </div>
@@ -4020,7 +4267,7 @@ body.intro-active #portfolioRoot {
               <div class="sim-input-group">
                 <label for="flagInput">Enter CTF Flag:</label>
                 <div class="input-wrapper">
-                  <input type="text" id="flagInput" placeholder="flag{nischay_cyber_pro}" value="flag{nischay_ctf_2024}">
+                  <input type="text" id="flagInput" placeholder="flag{nischay_cyber_pro}" value="flag{nischay_ctf_2026}">
                   <button id="verifyFlagBtn" class="btn btn-sm btn-primary">Check Flag</button>
                 </div>
                 <div id="flagOutput" class="flag-output">Status: Ready for input verification</div>
@@ -4040,77 +4287,39 @@ body.intro-active #portfolioRoot {
     <section class="section projects-section" id="projects">
       <div class="container">
         <div class="section-badge"><i class="fa-solid fa-diagram-project"></i> Portfolio Works</div>
-        <h2 class="section-title">Featured Projects & Contributions</h2>
+        <h2 class="section-title">Featured Projects &amp; Contributions</h2>
         <p class="section-subtitle">
-          A blend of hackathon solutions, algorithmic repositories, and developer tools.
+          A blend of algorithmic repositories and web engineering projects.
         </p>
 
         <div class="projects-grid">
-          <!-- Project 1: Smart India Hackathon -->
-          <article class="glass-card project-card featured">
-            <div class="project-banner">
-              <span class="project-tag-featured"><i class="fa-solid fa-star"></i> Smart India Hackathon '24</span>
-              <span class="project-status">Healthcare Innovation</span>
-            </div>
-            <div class="project-content">
-              <h3 class="project-title">Smart Dementia Care & Elder Support System</h3>
-              <p class="project-desc">
-                An innovative technology solution crafted for the <strong>Smart India Hackathon</strong> dedicated to supporting 
-                elderly individuals living with dementia and memory impairments. Designed to assist family caregivers with 
-                safety geo-fencing, proactive emergency alerts, daily medication tracking, and intuitive memory cues.
-              </p>
-
-              <div class="project-role-box">
-                <i class="fa-solid fa-user-check"></i>
-                <span><strong>Role & Focus:</strong> System architecture, safety verification logic & backend coordination.</span>
-              </div>
-
-              <div class="project-tech-tags">
-                <span>Python</span>
-                <span>Geo-Services</span>
-                <span>Alert Telemetry</span>
-                <span>UI/UX</span>
-                <span>IoT Concept</span>
-              </div>
-
-              <div class="project-links">
-                <a href="mailto:jainnischay66@gmail.com?subject=Inquiry%20regarding%20SIH%20Dementia%20Project" class="btn btn-sm btn-primary">
-                  <i class="fa-solid fa-circle-info"></i> Project Details
-                </a>
-                <a href="https://github.com/jainnischay66-ops" target="_blank" rel="noopener" class="btn btn-sm btn-glass">
-                  <i class="fa-brands fa-github"></i> Repository
-                </a>
-              </div>
-            </div>
-          </article>
-
-          <!-- Project 2: CP & CTF Vault -->
+          <!-- Project 1: Codeforces Solutions Vault -->
           <article class="glass-card project-card">
             <div class="project-banner">
               <span class="project-tag"><i class="fa-solid fa-folder-tree"></i> Code Repository</span>
               <span class="project-status">Continuously Updated</span>
             </div>
             <div class="project-content">
-              <h3 class="project-title">Competitive Programming & CTF Vault</h3>
+              <h3 class="project-title">Codeforces Solutions Vault</h3>
               <p class="project-desc">
-                A structured, documented repository housing 150+ modular solutions to competitive programming challenges (Codeforces, AtCoder) 
-                and write-ups for picoCTF challenges across cryptography, forensics, and binary reverse engineering.
+                An automated repository housing <span data-stat="totalSolvedDisplay">345+</span> solved Codeforces problems pushed via CFPusher, 
+                organized by contest ID and indexed by algorithmic topic in Python 3.
               </p>
 
               <div class="project-role-box">
                 <i class="fa-solid fa-code"></i>
-                <span><strong>Stack:</strong> C++20, Python 3, Markdown documentation, Makefiles</span>
+                <span><strong>Stack:</strong> Python 3, CFPusher automation, Markdown topic index</span>
               </div>
 
               <div class="project-tech-tags">
-                <span>C++20</span>
-                <span>Python</span>
+                <span>Python 3</span>
+                <span>Codeforces</span>
                 <span>Algorithms</span>
-                <span>CTF Write-ups</span>
+                <span>CFPusher</span>
               </div>
 
               <div class="project-links">
-                <a href="https://github.com/jainnischay66-ops" target="_blank" rel="noopener" class="btn btn-sm btn-primary">
+                <a href="https://github.com/jainnischay66-ops/Codeforces" target="_blank" rel="noopener" class="btn btn-sm btn-primary">
                   <i class="fa-brands fa-github"></i> Browse Code
                 </a>
                 <a href="https://codeforces.com/profile/insaneNischay" target="_blank" rel="noopener" class="btn btn-sm btn-glass">
@@ -4120,7 +4329,7 @@ body.intro-active #portfolioRoot {
             </div>
           </article>
 
-          <!-- Project 3: Modern Portfolio Website -->
+          <!-- Project 2: Modern Portfolio Website -->
           <article class="glass-card project-card">
             <div class="project-banner">
               <span class="project-tag"><i class="fa-solid fa-globe"></i> Web Engineering</span>
@@ -4146,11 +4355,58 @@ body.intro-active #portfolioRoot {
               </div>
 
               <div class="project-links">
-                <a href="https://github.com/jainnischay66-ops" target="_blank" rel="noopener" class="btn btn-sm btn-primary">
+                <a href="https://github.com/jainnischay66-ops/portfolio" target="_blank" rel="noopener" class="btn btn-sm btn-primary">
                   <i class="fa-brands fa-github"></i> Source Code
                 </a>
                 <a href="#hero" class="btn btn-sm btn-glass">
                   <i class="fa-solid fa-play"></i> Back to Top
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Hackathons Section -->
+    <section class="section hackathons-section" id="hackathons">
+      <div class="container">
+        <div class="section-badge"><i class="fa-solid fa-trophy"></i> Hackathons</div>
+        <h2 class="section-title">Hackathons &amp; Applied Builds</h2>
+        <p class="section-subtitle">
+          National hackathon experience applying engineering fundamentals to real-world problem statements.
+        </p>
+
+        <div class="hackathons-grid">
+          <article class="glass-card project-card featured">
+            <div class="project-banner">
+              <span class="project-tag-featured"><i class="fa-solid fa-star"></i> Smart India Hackathon '26</span>
+              <span class="project-status">Healthcare Innovation</span>
+            </div>
+            <div class="project-content">
+              <h3 class="project-title">Smart Dementia Care &amp; Elder Support System</h3>
+              <p class="project-desc">
+                An innovative technology solution crafted for the <strong>Smart India Hackathon</strong> dedicated to supporting 
+                elderly individuals living with dementia and memory impairments. Designed to assist family caregivers with 
+                safety geo-fencing, proactive emergency alerts, daily medication tracking, and intuitive memory cues.
+              </p>
+
+              <div class="project-role-box">
+                <i class="fa-solid fa-user-check"></i>
+                <span><strong>Role &amp; Focus:</strong> System architecture, safety verification logic &amp; backend coordination.</span>
+              </div>
+
+              <div class="project-tech-tags">
+                <span>Python</span>
+                <span>Geo-Services</span>
+                <span>Alert Telemetry</span>
+                <span>UI/UX</span>
+                <span>IoT Concept</span>
+              </div>
+
+              <div class="project-links">
+                <a href="mailto:jainnischay66@gmail.com?subject=Inquiry%20regarding%20SIH%20Dementia%20Project" class="btn btn-sm btn-primary">
+                  <i class="fa-solid fa-circle-info"></i> Project Details
                 </a>
               </div>
             </div>
@@ -4242,7 +4498,7 @@ body.intro-active #portfolioRoot {
       </div>
 
       <div class="footer-copy">
-        <span>&copy; 2024–2026 Nischay Jain. Crafted with modern HTML5 & CSS3.</span>
+        <span>&copy; 2026 Nischay Jain. Crafted with modern HTML5 & CSS3.</span>
         <button id="footerReplayYtIntroBtn" class="replay-intro-btn" type="button" title="Replay Cinematic Video Intro">
           <i class="fa-solid fa-film"></i> Video Intro
         </button>
@@ -4259,6 +4515,7 @@ body.intro-active #portfolioRoot {
 
   <!-- Three.js Library for 3D Cyber Core & Mesh Rendering -->
   <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="stats.js"></script>
   <script>
 /**
  * Portfolio JavaScript - Nischay Jain
@@ -4267,13 +4524,143 @@ body.intro-active #portfolioRoot {
  * 2. 3D Card Tilt with Dynamic Specular Glare
  * 3. 3D Scroll Reveal & Entrance Animations
  * 4. Ambient 3D Mouse Parallax on Glow Orbs
- * 5. Codeforces 153-Problem Heatmap Animation
+ * 5. Codeforces Problem Heatmap Animation
  * 6. CTF Flag Verifier Simulator with 3D Celebration
  * 7. Copy-to-Clipboard Toast & Mobile Navigation Drawer
  */
 
 document.addEventListener('DOMContentLoaded', () => {
   const isReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const stats = window.PORTFOLIO_STATS;
+
+  // Hydrate all Codeforces & Portfolio stats from single source of truth (stats.js)
+  function formatRelativeTime(isoStr) {
+    const ts = Date.parse(isoStr);
+    if (Number.isNaN(ts)) return 'recently';
+    const diffSec = Math.max(0, Math.floor((Date.now() - ts) / 1000));
+    if (diffSec < 60) return 'just now';
+    const mins = Math.floor(diffSec / 60);
+    if (mins < 60) return `${mins} minute${mins === 1 ? '' : 's'} ago`;
+    const hours = Math.floor(mins / 60);
+    if (hours < 24) return `${hours} hour${hours === 1 ? '' : 's'} ago`;
+    const days = Math.floor(hours / 24);
+    return `${days} day${days === 1 ? '' : 's'} ago`;
+  }
+
+  function renderCodeforcesGrid(totalSolved, animate) {
+    const cfGrid = document.getElementById('codeforcesGrid');
+    if (!cfGrid) return;
+    cfGrid.innerHTML = '';
+    cfGrid.setAttribute('aria-label', `${totalSolved} solved problem tiles showing competitive programming progression`);
+    for (let i = 0; i <= totalSolved; i++) {
+      const tile = document.createElement('i');
+      if (i === totalSolved) {
+        tile.className = 'current';
+        tile.title = `Next Problem (#${i + 1}) - In Progress`;
+      } else {
+        tile.className = (!animate || isReduced) ? 'solved' : '';
+        tile.title = `Codeforces Problem #${i + 1} Conquered`;
+      }
+      cfGrid.appendChild(tile);
+    }
+
+    if (animate && !isReduced) {
+      const tiles = cfGrid.querySelectorAll('i:not(.current)');
+      let index = 0;
+      const animateGrid = () => {
+        const batch = 4;
+        for (let b = 0; b < batch && index < tiles.length; b++) {
+          tiles[index].classList.add('solved');
+          index++;
+        }
+        if (index < tiles.length) {
+          requestAnimationFrame(animateGrid);
+        }
+      };
+      setTimeout(animateGrid, 250);
+    }
+  }
+
+  function renderPortfolioStats(stats, animateGrid = false) {
+    if (!stats) return;
+
+    document.querySelectorAll('[data-stat="totalSolvedDisplay"]').forEach(el => {
+      el.textContent = stats.totalSolvedDisplay;
+    });
+    document.querySelectorAll('[data-stat="contests"]').forEach(el => {
+      el.textContent = String(stats.contests);
+    });
+    const hackCount = stats.hackathonsCount;
+    const hackLabel = hackCount === 1 ? '1 national hackathon' : `${hackCount} national hackathons`;
+    const hackChip = hackCount === 1 ? '1 Hackathon' : `${hackCount} Hackathons`;
+    document.querySelectorAll('[data-stat="hackathonsText"]').forEach(el => { el.textContent = hackLabel; });
+    document.querySelectorAll('[data-stat="hackathonsChipTitle"]').forEach(el => { el.textContent = hackChip; });
+
+    const freshnessEl = document.querySelector('[data-stat="cfFreshness"]');
+    if (freshnessEl && stats.updatedAt) {
+      freshnessEl.textContent = `Synced from Codeforces • updated ${formatRelativeTime(stats.updatedAt)}`;
+    }
+
+    const cpStatusEl = document.querySelector('[data-stat="cpStatusLine"]');
+    if (cpStatusEl) {
+      cpStatusEl.innerHTML = `Status: <span class="rank-badge newbie">${stats.rank}</span> &bull; Current Rating: <strong>${stats.rating}</strong> (Max: ${stats.maxRating}, ${stats.maxRank}) &bull; <strong>${stats.goal}</strong>`;
+    }
+
+    const tourCh2El = document.querySelector('[data-stat="tourChapter2Desc"]');
+    if (tourCh2El) {
+      const freqWord = stats.isDailyActive ? 'daily ' : '';
+      tourCh2El.innerHTML = `Solving problems ${freqWord}on Codeforces as <strong>@${stats.handle}</strong> (Current: ${stats.rating} ${stats.rank} &bull; building toward ICPC &bull; ${stats.goal}).`;
+    }
+
+    const tourPillsEl = document.querySelector('[data-stat="tourTopicPills"]');
+    if (tourPillsEl && Array.isArray(stats.topicCounts)) {
+      tourPillsEl.innerHTML = stats.topicCounts
+        .map(t => `<div class="slide-tag-item"><i class="fa-solid fa-circle-check"></i> ${t.label} (${t.display} solved)</div>`)
+        .join('');
+    }
+
+    const cpTopicsEl = document.getElementById('cpTopicsGrid');
+    if (cpTopicsEl && Array.isArray(stats.topicCounts)) {
+      const maxTopic = Math.max(...stats.topicCounts.map(t => t.count), 1);
+      cpTopicsEl.innerHTML = stats.topicCounts
+        .map(t => {
+          const pct = Math.max(12, Math.round((t.count / maxTopic) * 92));
+          return `<div class="topic-item"><div class="topic-header"><span>${t.label}</span><span class="topic-count">${t.display} solved</span></div><div class="progress-bar"><div class="fill" style="width: ${pct}%;"></div></div></div>`;
+        })
+        .join('');
+    }
+
+    const focusEl = document.querySelector('[data-stat="dsaFocusTags"]');
+    if (focusEl && Array.isArray(stats.focusTags)) {
+      focusEl.innerHTML = stats.focusTags.map(f => `<span class="tech-tag">${f.tag}</span>`).join('');
+    }
+
+    const bandsEl = document.querySelector('[data-stat="dsaRatingBands"]');
+    if (bandsEl && Array.isArray(stats.ratingBands)) {
+      bandsEl.innerHTML = stats.ratingBands.map(b => `<span class="dsa-band-pill">${b.label}: <strong>${b.display}</strong></span>`).join('');
+    }
+
+    const momEl = document.querySelector('[data-stat="dsaMomentum"]');
+    if (momEl && stats.hardestProblem) {
+      momEl.innerHTML = `<strong>${stats.solved30dDisplay}</strong> solved in the last 30 days &bull; <strong>${stats.solved90dDisplay}</strong> in the last 90<br>Hardest solved: <strong>${stats.hardestProblem.name} (${stats.hardestProblem.rating})</strong>`;
+    }
+
+    const pathEl = document.querySelector('[data-stat="dsaLearningPath"]');
+    if (pathEl && Array.isArray(stats.focusTags) && Array.isArray(stats.nextUpTags)) {
+      const focusNames = stats.focusTags.map(f => f.tag).join(', ');
+      const nextNames = stats.nextUpTags.join(', ');
+      pathEl.innerHTML = `Strengthening <strong>${focusNames}</strong> &mdash; next up: <strong>${nextNames}</strong>`;
+    }
+
+    renderCodeforcesGrid(stats.totalSolved, animateGrid);
+  }
+
+  renderPortfolioStats(window.PORTFOLIO_STATS, true);
+  if (typeof window.loadLivePortfolioStats === 'function') {
+    window.loadLivePortfolioStats((updatedStats) => {
+      renderPortfolioStats(updatedStats, false);
+    });
+  }
 
   // =========================================================================
   // 1. Navigation: Scroll Effects & Mobile Drawer
@@ -4718,41 +5105,7 @@ document.addEventListener('DOMContentLoaded', () => {
     }, { passive: true });
   }
 
-  // =========================================================================
-  // 6. Codeforces Problem Heatmap Grid (153 Problems)
-  // =========================================================================
-  const cfGrid = document.getElementById('codeforcesGrid');
-  const TOTAL_SOLVED = 153;
-
-  if (cfGrid) {
-    for (let i = 0; i <= TOTAL_SOLVED; i++) {
-      const tile = document.createElement('i');
-      if (i === TOTAL_SOLVED) {
-        tile.className = 'current';
-        tile.title = `Next Problem (#${i + 1}) - In Progress`;
-      } else {
-        tile.className = isReduced ? 'solved' : '';
-        tile.title = `Codeforces Problem #${i + 1} Conquered`;
-      }
-      cfGrid.appendChild(tile);
-    }
-
-    if (!isReduced) {
-      const tiles = cfGrid.querySelectorAll('i:not(.current)');
-      let index = 0;
-      const animateGrid = () => {
-        const batch = 4;
-        for (let b = 0; b < batch && index < tiles.length; b++) {
-          tiles[index].classList.add('solved');
-          index++;
-        }
-        if (index < tiles.length) {
-          requestAnimationFrame(animateGrid);
-        }
-      };
-      setTimeout(animateGrid, 250);
-    }
-  }
+  // (Codeforces Problem Heatmap Grid is rendered by renderPortfolioStats above)
 
   // =========================================================================
   // 7. CTF Flag Verification Simulator with 3D Celebration
@@ -4763,7 +5116,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   if (verifyFlagBtn && flagInput && flagOutput) {
     const validFlags = [
-      'flag{nischay_ctf_2024}',
+      'flag{nischay_ctf_2026}',
       'flag{nischay_cyber_pro}',
       'flag{insane_nischay_flag}',
       'flag{nj_sec_verified}'

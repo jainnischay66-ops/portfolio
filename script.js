@@ -5,7 +5,7 @@
  * 2. 3D Card Tilt with Dynamic Specular Glare
  * 3. 3D Scroll Reveal & Entrance Animations
  * 4. Ambient 3D Mouse Parallax on Glow Orbs
- * 5. Codeforces 153-Problem Heatmap Animation
+ * 5. Codeforces Problem Heatmap Animation
  * 6. CTF Flag Verifier Simulator with 3D Celebration
  * 7. Copy-to-Clipboard Toast & Mobile Navigation Drawer
  */
@@ -457,10 +457,10 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   // =========================================================================
-  // 6. Codeforces Problem Heatmap Grid (153 Problems)
+  // 6. Codeforces Problem Heatmap Grid (Dynamic from stats.js)
   // =========================================================================
   const cfGrid = document.getElementById('codeforcesGrid');
-  const TOTAL_SOLVED = 153;
+  const TOTAL_SOLVED = (window.PORTFOLIO_STATS && window.PORTFOLIO_STATS.totalSolved) || 345;
 
   if (cfGrid) {
     for (let i = 0; i <= TOTAL_SOLVED; i++) {
@@ -501,7 +501,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   if (verifyFlagBtn && flagInput && flagOutput) {
     const validFlags = [
-      'flag{nischay_ctf_2024}',
+      'flag{nischay_ctf_2026}',
       'flag{nischay_cyber_pro}',
       'flag{insane_nischay_flag}',
       'flag{nj_sec_verified}'

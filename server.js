@@ -20,8 +20,22 @@ const MIME_TYPES = {
   '.ttf': 'font/ttf'
 };
 
-const server = http.createServer((req, res) => {
+const server = http.createServer(async (req, res) => {
   let reqPath = decodeURI(req.url.split('?')[0]);
+  if (reqPath === '/api/cf-stats') {
+    try {
+      const { computeStats } = await import('./scripts/compute-stats.mjs');
+      const stats = await computeStats('insaneNischay');
+      res.writeHead(200, {
+        'Content-Type': 'application/json; charset=utf-8',
+        'Cache-Control': 's-maxage=3600, stale-while-revalidate=86400'
+      });
+      return res.end(JSON.stringify(stats));
+    } catch (err) {
+      res.writeHead(503, { 'Content-Type': 'application/json; charset=utf-8' });
+      return res.end(JSON.stringify({ error: 'Unable to fetch live Codeforces stats at this time.' }));
+    }
+  }
   if (reqPath === '/' || reqPath === '') reqPath = '/index.html';
   
   const filePath = path.join(__dirname, reqPath);
