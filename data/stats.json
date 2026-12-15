@@ -1,29 +1,29 @@
 {
   "handle": "insaneNischay",
   "profileUrl": "https://codeforces.com/profile/insaneNischay",
-  "rating": 1157,
+  "rating": 1209,
   "maxRating": 1227,
-  "rank": "Newbie",
+  "rank": "Pupil",
   "maxRank": "Pupil",
-  "nextRank": "Pupil",
-  "goal": "Goal: Pupil",
-  "contests": 11,
+  "nextRank": "Specialist",
+  "goal": "Goal: Specialist",
+  "contests": 13,
   "bestRank": 1648,
   "biggestGain": 428,
-  "totalSolved": 345,
-  "totalSolvedDisplay": "345+",
+  "totalSolved": 356,
+  "totalSolvedDisplay": "355+",
   "solved30d": 119,
   "solved30dDisplay": "115+",
-  "solved90d": 342,
-  "solved90dDisplay": "340+",
+  "solved90d": 353,
+  "solved90dDisplay": "350+",
   "activeDays30d": 28,
   "isDailyActive": true,
   "topicCounts": [
     {
       "key": "bitwise",
       "label": "Bitwise & Number Theory",
-      "count": 159,
-      "display": "155+"
+      "count": 166,
+      "display": "165+"
     },
     {
       "key": "twopointers",
@@ -34,8 +34,8 @@
     {
       "key": "greedy",
       "label": "Greedy & Constructive",
-      "count": 117,
-      "display": "115+"
+      "count": 121,
+      "display": "120+"
     },
     {
       "key": "dp",
@@ -46,8 +46,8 @@
     {
       "key": "bsearch",
       "label": "Binary Search & Sliding Window",
-      "count": 6,
-      "display": "6"
+      "count": 7,
+      "display": "7"
     }
   ],
   "ratingBands": [
@@ -58,8 +58,8 @@
     },
     {
       "label": "900–1100",
-      "count": 169,
-      "display": "165+"
+      "count": 175,
+      "display": "175+"
     },
     {
       "label": "1200–1400",
@@ -79,11 +79,11 @@
     },
     {
       "tag": "math",
-      "count60d": 123
+      "count60d": 124
     },
     {
       "tag": "greedy",
-      "count60d": 81
+      "count60d": 83
     }
   ],
   "nextUpTags": [
@@ -98,5 +98,5 @@
     "mainTag": "math"
   },
   "hackathonsCount": 1,
-  "updatedAt": "2026-12-14T11:56:38.265Z"
+  "updatedAt": "2026-12-15T21:08:49.552Z"
 }
