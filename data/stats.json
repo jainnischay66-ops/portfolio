@@ -75,15 +75,15 @@
   "focusTags": [
     {
       "tag": "implementation",
-      "count60d": 145
+      "count60d": 141
     },
     {
       "tag": "math",
-      "count60d": 124
+      "count60d": 122
     },
     {
       "tag": "greedy",
-      "count60d": 83
+      "count60d": 80
     }
   ],
   "nextUpTags": [
@@ -98,5 +98,5 @@
     "mainTag": "math"
   },
   "hackathonsCount": 1,
-  "updatedAt": "2026-12-15T21:08:49.552Z"
+  "updatedAt": "2026-12-16T13:07:31.806Z"
 }
