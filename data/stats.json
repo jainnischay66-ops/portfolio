@@ -10,9 +10,9 @@
   "contests": 13,
   "bestRank": 1648,
   "biggestGain": 428,
-  "totalSolved": 359,
-  "totalSolvedDisplay": "355+",
-  "solved30d": 117,
+  "totalSolved": 362,
+  "totalSolvedDisplay": "360+",
+  "solved30d": 115,
   "solved30dDisplay": "115+",
   "solved90d": 351,
   "solved90dDisplay": "350+",
@@ -22,8 +22,8 @@
     {
       "key": "bitwise",
       "label": "Bitwise & Number Theory",
-      "count": 169,
-      "display": "165+"
+      "count": 172,
+      "display": "170+"
     },
     {
       "key": "twopointers",
@@ -34,7 +34,7 @@
     {
       "key": "greedy",
       "label": "Greedy & Constructive",
-      "count": 122,
+      "count": 123,
       "display": "120+"
     },
     {
@@ -58,8 +58,8 @@
     },
     {
       "label": "900–1100",
-      "count": 178,
-      "display": "175+"
+      "count": 181,
+      "display": "180+"
     },
     {
       "label": "1200–1400",
@@ -75,15 +75,15 @@
   "focusTags": [
     {
       "tag": "implementation",
-      "count60d": 139
+      "count60d": 136
     },
     {
       "tag": "math",
-      "count60d": 122
+      "count60d": 119
     },
     {
       "tag": "greedy",
-      "count60d": 79
+      "count60d": 77
     }
   ],
   "nextUpTags": [
@@ -98,5 +98,5 @@
     "mainTag": "math"
   },
   "hackathonsCount": 1,
-  "updatedAt": "2026-12-17T07:59:42.048Z"
+  "updatedAt": "2026-12-18T07:41:57.796Z"
 }
