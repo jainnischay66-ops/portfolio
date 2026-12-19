@@ -10,11 +10,11 @@
   "contests": 13,
   "bestRank": 1648,
   "biggestGain": 428,
-  "totalSolved": 362,
-  "totalSolvedDisplay": "360+",
-  "solved30d": 115,
-  "solved30dDisplay": "115+",
-  "solved90d": 351,
+  "totalSolved": 365,
+  "totalSolvedDisplay": "365+",
+  "solved30d": 113,
+  "solved30dDisplay": "110+",
+  "solved90d": 354,
   "solved90dDisplay": "350+",
   "activeDays30d": 28,
   "isDailyActive": true,
@@ -22,7 +22,7 @@
     {
       "key": "bitwise",
       "label": "Bitwise & Number Theory",
-      "count": 172,
+      "count": 173,
       "display": "170+"
     },
     {
@@ -34,8 +34,8 @@
     {
       "key": "greedy",
       "label": "Greedy & Constructive",
-      "count": 123,
-      "display": "120+"
+      "count": 125,
+      "display": "125+"
     },
     {
       "key": "dp",
@@ -46,8 +46,8 @@
     {
       "key": "bsearch",
       "label": "Binary Search & Sliding Window",
-      "count": 7,
-      "display": "7"
+      "count": 8,
+      "display": "8"
     }
   ],
   "ratingBands": [
@@ -58,7 +58,7 @@
     },
     {
       "label": "900–1100",
-      "count": 181,
+      "count": 184,
       "display": "180+"
     },
     {
@@ -75,11 +75,11 @@
   "focusTags": [
     {
       "tag": "implementation",
-      "count60d": 136
+      "count60d": 133
     },
     {
       "tag": "math",
-      "count60d": 119
+      "count60d": 115
     },
     {
       "tag": "greedy",
@@ -98,5 +98,5 @@
     "mainTag": "math"
   },
   "hackathonsCount": 1,
-  "updatedAt": "2026-12-18T07:41:57.796Z"
+  "updatedAt": "2026-12-19T07:23:03.350Z"
 }
