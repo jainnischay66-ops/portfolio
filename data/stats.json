@@ -12,8 +12,8 @@
   "biggestGain": 428,
   "totalSolved": 371,
   "totalSolvedDisplay": "370+",
-  "solved30d": 111,
-  "solved30dDisplay": "110+",
+  "solved30d": 107,
+  "solved30dDisplay": "105+",
   "solved90d": 360,
   "solved90dDisplay": "360+",
   "activeDays30d": 28,
@@ -75,15 +75,15 @@
   "focusTags": [
     {
       "tag": "implementation",
-      "count60d": 132
+      "count60d": 128
     },
     {
       "tag": "math",
-      "count60d": 112
+      "count60d": 107
     },
     {
       "tag": "greedy",
-      "count60d": 77
+      "count60d": 76
     }
   ],
   "nextUpTags": [
@@ -98,5 +98,5 @@
     "mainTag": "math"
   },
   "hackathonsCount": 1,
-  "updatedAt": "2026-12-21T08:20:43.971Z"
+  "updatedAt": "2026-12-22T08:24:48.775Z"
 }
