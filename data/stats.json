@@ -1,29 +1,29 @@
 {
   "handle": "insaneNischay",
   "profileUrl": "https://codeforces.com/profile/insaneNischay",
-  "rating": 1209,
-  "maxRating": 1227,
+  "rating": 1253,
+  "maxRating": 1253,
   "rank": "Pupil",
   "maxRank": "Pupil",
   "nextRank": "Specialist",
   "goal": "Goal: Specialist",
-  "contests": 13,
+  "contests": 14,
   "bestRank": 1648,
   "biggestGain": 428,
-  "totalSolved": 371,
-  "totalSolvedDisplay": "370+",
-  "solved30d": 107,
-  "solved30dDisplay": "105+",
-  "solved90d": 360,
-  "solved90dDisplay": "360+",
+  "totalSolved": 379,
+  "totalSolvedDisplay": "375+",
+  "solved30d": 112,
+  "solved30dDisplay": "110+",
+  "solved90d": 368,
+  "solved90dDisplay": "365+",
   "activeDays30d": 28,
   "isDailyActive": true,
   "topicCounts": [
     {
       "key": "bitwise",
       "label": "Bitwise & Number Theory",
-      "count": 174,
-      "display": "170+"
+      "count": 178,
+      "display": "175+"
     },
     {
       "key": "twopointers",
@@ -34,13 +34,13 @@
     {
       "key": "greedy",
       "label": "Greedy & Constructive",
-      "count": 127,
-      "display": "125+"
+      "count": 134,
+      "display": "130+"
     },
     {
       "key": "dp",
       "label": "Dynamic Programming",
-      "count": 13,
+      "count": 14,
       "display": "10+"
     },
     {
@@ -58,7 +58,7 @@
     },
     {
       "label": "900–1100",
-      "count": 190,
+      "count": 193,
       "display": "190+"
     },
     {
@@ -75,15 +75,15 @@
   "focusTags": [
     {
       "tag": "implementation",
-      "count60d": 128
+      "count60d": 126
     },
     {
       "tag": "math",
-      "count60d": 107
+      "count60d": 109
     },
     {
       "tag": "greedy",
-      "count60d": 76
+      "count60d": 78
     }
   ],
   "nextUpTags": [
@@ -98,5 +98,5 @@
     "mainTag": "math"
   },
   "hackathonsCount": 1,
-  "updatedAt": "2026-12-22T08:24:48.775Z"
+  "updatedAt": "2026-12-23T08:15:42.825Z"
 }
