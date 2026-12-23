@@ -12,16 +12,16 @@
   "biggestGain": 428,
   "totalSolved": 379,
   "totalSolvedDisplay": "375+",
-  "solved30d": 112,
+  "solved30d": 110,
   "solved30dDisplay": "110+",
   "solved90d": 368,
   "solved90dDisplay": "365+",
-  "activeDays30d": 28,
+  "activeDays30d": 27,
   "isDailyActive": true,
   "topicCounts": [
     {
       "key": "bitwise",
-      "label": "Bitwise & Number Theory",
+      "label": "Math, Number Theory & Bitmasks",
       "count": 178,
       "display": "175+"
     },
@@ -98,5 +98,5 @@
     "mainTag": "math"
   },
   "hackathonsCount": 1,
-  "updatedAt": "2026-12-23T08:15:42.825Z"
+  "updatedAt": "2026-12-23T11:50:52.218Z"
 }

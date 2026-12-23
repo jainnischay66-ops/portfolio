@@ -138,7 +138,7 @@ export async function computeStats(handle = 'insaneNischay') {
   const totalSolvedDisplay = roundDisplay(totalSolved);
 
   const topicDefs = [
-    { key: 'bitwise', label: 'Bitwise & Number Theory', tags: new Set(['bitmasks', 'math', 'number theory']) },
+    { key: 'bitwise', label: 'Math, Number Theory & Bitmasks', tags: new Set(['bitmasks', 'math', 'number theory']) },
     { key: 'twopointers', label: 'Prefix Sums & Two Pointers', tags: new Set(['two pointers']) },
     { key: 'greedy', label: 'Greedy & Constructive', tags: new Set(['greedy', 'constructive algorithms']) },
     { key: 'dp', label: 'Dynamic Programming', tags: new Set(['dp']) },

@@ -7,40 +7,40 @@
 window.PORTFOLIO_STATS = {
   handle: 'insaneNischay',
   profileUrl: 'https://codeforces.com/profile/insaneNischay',
-  rating: 1157,
-  maxRating: 1227,
-  rank: 'Newbie',
+  rating: 1253,
+  maxRating: 1253,
+  rank: 'Pupil',
   maxRank: 'Pupil',
-  nextRank: 'Pupil',
-  goal: 'Goal: Pupil',
-  contests: 11,
+  nextRank: 'Specialist',
+  goal: 'Goal: Specialist',
+  contests: 14,
   bestRank: 1648,
   biggestGain: 428,
-  totalSolved: 345,
-  totalSolvedDisplay: '345+',
-  solved30d: 119,
-  solved30dDisplay: '115+',
-  solved90d: 342,
-  solved90dDisplay: '340+',
-  activeDays30d: 28,
+  totalSolved: 379,
+  totalSolvedDisplay: '375+',
+  solved30d: 110,
+  solved30dDisplay: '110+',
+  solved90d: 368,
+  solved90dDisplay: '365+',
+  activeDays30d: 27,
   isDailyActive: true,
   topicCounts: [
-    { key: 'bitwise', label: 'Bitwise & Number Theory', count: 159, display: '155+' },
-    { key: 'twopointers', label: 'Prefix Sums & Two Pointers', count: 4, display: '4' },
-    { key: 'greedy', label: 'Greedy & Constructive', count: 117, display: '115+' },
-    { key: 'dp', label: 'Dynamic Programming', count: 12, display: '10+' },
-    { key: 'bsearch', label: 'Binary Search & Sliding Window', count: 6, display: '6' }
+    { key: 'bitwise', label: 'Math, Number Theory & Bitmasks', count: 178, display: '175+' },
+    { key: 'twopointers', label: 'Prefix Sums & Two Pointers', count: 6, display: '6' },
+    { key: 'greedy', label: 'Greedy & Constructive', count: 134, display: '130+' },
+    { key: 'dp', label: 'Dynamic Programming', count: 14, display: '10+' },
+    { key: 'bsearch', label: 'Binary Search & Sliding Window', count: 9, display: '9' }
   ],
   ratingBands: [
     { label: '≤800', count: 122, display: '120+' },
-    { label: '900–1100', count: 169, display: '165+' },
+    { label: '900–1100', count: 193, display: '190+' },
     { label: '1200–1400', count: 26, display: '25+' },
     { label: '1500+', count: 12, display: '10+' }
   ],
   focusTags: [
-    { tag: 'implementation', count60d: 145 },
-    { tag: 'math', count60d: 123 },
-    { tag: 'greedy', count60d: 81 }
+    { tag: 'implementation', count60d: 126 },
+    { tag: 'math', count60d: 109 },
+    { tag: 'greedy', count60d: 78 }
   ],
   nextUpTags: ['trees', 'dsu'],
   hardestProblem: {
@@ -50,8 +50,8 @@ window.PORTFOLIO_STATS = {
     rating: 2000,
     mainTag: 'math'
   },
-  hackathonsCount: 1,
-  updatedAt: '2026-12-14T11:56:38.265Z'
+  hackathonsCount: 2,
+  updatedAt: '2026-12-23T11:50:52.218Z'
 };
 
 window.loadLivePortfolioStats = async function (onUpdate) {
