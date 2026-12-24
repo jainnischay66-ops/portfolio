@@ -10,13 +10,13 @@
   "contests": 14,
   "bestRank": 1648,
   "biggestGain": 428,
-  "totalSolved": 379,
-  "totalSolvedDisplay": "375+",
-  "solved30d": 110,
-  "solved30dDisplay": "110+",
-  "solved90d": 368,
-  "solved90dDisplay": "365+",
-  "activeDays30d": 27,
+  "totalSolved": 382,
+  "totalSolvedDisplay": "380+",
+  "solved30d": 109,
+  "solved30dDisplay": "105+",
+  "solved90d": 371,
+  "solved90dDisplay": "370+",
+  "activeDays30d": 28,
   "isDailyActive": true,
   "topicCounts": [
     {
@@ -34,20 +34,20 @@
     {
       "key": "greedy",
       "label": "Greedy & Constructive",
-      "count": 134,
-      "display": "130+"
+      "count": 135,
+      "display": "135+"
     },
     {
       "key": "dp",
       "label": "Dynamic Programming",
-      "count": 14,
-      "display": "10+"
+      "count": 15,
+      "display": "15+"
     },
     {
       "key": "bsearch",
       "label": "Binary Search & Sliding Window",
-      "count": 9,
-      "display": "9"
+      "count": 10,
+      "display": "10+"
     }
   ],
   "ratingBands": [
@@ -58,12 +58,12 @@
     },
     {
       "label": "900–1100",
-      "count": 193,
+      "count": 194,
       "display": "190+"
     },
     {
       "label": "1200–1400",
-      "count": 26,
+      "count": 28,
       "display": "25+"
     },
     {
@@ -79,11 +79,11 @@
     },
     {
       "tag": "math",
-      "count60d": 109
+      "count60d": 108
     },
     {
       "tag": "greedy",
-      "count60d": 78
+      "count60d": 79
     }
   ],
   "nextUpTags": [
@@ -98,5 +98,5 @@
     "mainTag": "math"
   },
   "hackathonsCount": 1,
-  "updatedAt": "2026-12-23T11:50:52.218Z"
+  "updatedAt": "2026-12-24T08:14:00.423Z"
 }
