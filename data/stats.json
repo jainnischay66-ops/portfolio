@@ -1,29 +1,29 @@
 {
   "handle": "insaneNischay",
   "profileUrl": "https://codeforces.com/profile/insaneNischay",
-  "rating": 1253,
+  "rating": 1245,
   "maxRating": 1253,
   "rank": "Pupil",
   "maxRank": "Pupil",
   "nextRank": "Specialist",
   "goal": "Goal: Specialist",
-  "contests": 14,
+  "contests": 15,
   "bestRank": 1648,
   "biggestGain": 428,
-  "totalSolved": 385,
+  "totalSolved": 388,
   "totalSolvedDisplay": "385+",
   "solved30d": 108,
   "solved30dDisplay": "105+",
-  "solved90d": 374,
-  "solved90dDisplay": "370+",
+  "solved90d": 377,
+  "solved90dDisplay": "375+",
   "activeDays30d": 28,
   "isDailyActive": true,
   "topicCounts": [
     {
       "key": "bitwise",
       "label": "Math, Number Theory & Bitmasks",
-      "count": 179,
-      "display": "175+"
+      "count": 180,
+      "display": "180+"
     },
     {
       "key": "twopointers",
@@ -34,7 +34,7 @@
     {
       "key": "greedy",
       "label": "Greedy & Constructive",
-      "count": 137,
+      "count": 139,
       "display": "135+"
     },
     {
@@ -53,8 +53,8 @@
   "ratingBands": [
     {
       "label": "≤800",
-      "count": 122,
-      "display": "120+"
+      "count": 125,
+      "display": "125+"
     },
     {
       "label": "900–1100",
@@ -75,15 +75,15 @@
   "focusTags": [
     {
       "tag": "implementation",
-      "count60d": 123
+      "count60d": 120
     },
     {
       "tag": "math",
-      "count60d": 106
+      "count60d": 104
     },
     {
       "tag": "greedy",
-      "count60d": 79
+      "count60d": 78
     }
   ],
   "nextUpTags": [
@@ -98,5 +98,5 @@
     "mainTag": "math"
   },
   "hackathonsCount": 1,
-  "updatedAt": "2026-12-25T08:30:52.346Z"
+  "updatedAt": "2026-12-26T08:05:16.455Z"
 }
